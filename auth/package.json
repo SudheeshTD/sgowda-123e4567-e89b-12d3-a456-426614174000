@@ -1,0 +1,11 @@
+{
+  "name": "@sgowda-123e4567-e89b-12d3-a456-426614174000/auth",
+  "version": "0.0.1",
+  "private": true,
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}
